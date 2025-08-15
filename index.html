@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método de Gauss-Jordan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Método de Gauss-Jordan + Dependencia e Independencia Lineal</h1>
+        <p class="autor">Creado por Ivan Peñaherrera</p>
+
+        <div class="card">
+            <label>Matriz A:</label>
+            <textarea id="matrizA" placeholder="1,2,3;4,5,6;7,8,9"></textarea>
+
+            <label>Vector b (opcional):</label>
+            <textarea id="vectorB" placeholder="Ej: 8; -11; -3"></textarea>
+
+            <button id="calcular">Calcular</button> 
+        </div>
+
+        <div class="resultado">
+            <h3>Procesos:</h3>
+            <div id="pasos"></div>
+
+            <h3>Diagnóstico:</h3>
+            <pre id="diagnostico"></pre>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
